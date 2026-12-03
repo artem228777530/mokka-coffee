@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню — МОККА | Кофе, альтернатива и десерты</title>
+  <meta name="description" content="Меню кофейни МОККА: эспрессо, фильтр, авторские напитки и десерты ручной работы.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Cpath d='M8 36h64v22a18 18 0 0 1-18 18H26a18 18 0 0 1-18-18V36z' fill='%23e0a458'/%3E%3Cellipse cx='40' cy='35' rx='26' ry='4' fill='%23f6ead8'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="МОККА — на главную">
+        <span class="logo-mark">
+          <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 36h64v22a18 18 0 0 1-18 18H26a18 18 0 0 1-18-18V36z" fill="#e0a458"/>
+            <path d="M72 40h10a10 10 0 0 1 0 20H72v-7h10a3 3 0 0 0 0-6H72v-7z" fill="#c77b3f"/>
+            <ellipse cx="40" cy="35" rx="26" ry="4" fill="#f6ead8"/>
+          </svg>
+        </span>
+        МОККА
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="index.html">Главная</a>
+        <a class="nav-link" href="menu.html">Меню</a>
+        <a class="nav-link" href="gallery.html">Галерея</a>
+        <a class="nav-link" href="contacts.html">Контакты</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top:150px">
+      <div class="container">
+        <div class="section-head">
+          <h1 class="section-title">Меню</h1>
+          <p class="section-sub">Фильтруйте мышью, ищите с клавиатуры, открывайте карточки стрелками и Enter</p>
+        </div>
+
+        <div class="chips" id="menu-chips" role="tablist" aria-label="Категории меню">
+          <button class="chip active" type="button" data-cat="all">Всё меню</button>
+          <button class="chip" type="button" data-cat="espresso">Эспрессо</button>
+          <button class="chip" type="button" data-cat="alt">Альтернатива</button>
+          <button class="chip" type="button" data-cat="author">Авторское</button>
+          <button class="chip" type="button" data-cat="dessert">Десерты</button>
+        </div>
+
+        <div class="search-wrap">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input class="search-input" id="menu-search" type="text" placeholder="Поиск по меню: латте, раф, чизкейк…" autocomplete="off">
+        </div>
+
+        <div class="menu-grid" id="menu-grid"></div>
+        <p class="empty-note" id="menu-empty" hidden>Ничего не нашлось. Попробуйте другой запрос.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">
+          <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 36h64v22a18 18 0 0 1-18 18H26a18 18 0 0 1-18-18V36z" fill="#e0a458"/>
+            <ellipse cx="40" cy="35" rx="26" ry="4" fill="#f6ead8"/>
+          </svg>
+        </span>
+        МОККА
+      </a>
+      <nav class="footer-nav" aria-label="Навигация в футере">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <p class="footer-note">© <span id="year">2026</span>, кофейня МОККА — учебный промо-проект по курсу «JavaScript DOM»</p>
+    </div>
+  </footer>
+
+  <script src="js/art.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

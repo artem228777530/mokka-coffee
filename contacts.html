@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — МОККА | Адрес, бронирование, FAQ</title>
+  <meta name="description" content="Контакты кофейни МОККА: адрес, часы работы, бронирование стола и ответы на частые вопросы.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Cpath d='M8 36h64v22a18 18 0 0 1-18 18H26a18 18 0 0 1-18-18V36z' fill='%23e0a458'/%3E%3Cellipse cx='40' cy='35' rx='26' ry='4' fill='%23f6ead8'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="МОККА — на главную">
+        <span class="logo-mark">
+          <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 36h64v22a18 18 0 0 1-18 18H26a18 18 0 0 1-18-18V36z" fill="#e0a458"/>
+            <path d="M72 40h10a10 10 0 0 1 0 20H72v-7h10a3 3 0 0 0 0-6H72v-7z" fill="#c77b3f"/>
+            <ellipse cx="40" cy="35" rx="26" ry="4" fill="#f6ead8"/>
+          </svg>
+        </span>
+        МОККА
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="index.html">Главная</a>
+        <a class="nav-link" href="menu.html">Меню</a>
+        <a class="nav-link" href="gallery.html">Галерея</a>
+        <a class="nav-link" href="contacts.html">Контакты</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top:150px">
+      <div class="container">
+        <div class="section-head">
+          <h1 class="section-title">Контакты</h1>
+          <p class="section-sub">Приходите, бронируйте, тяните чашку мышью или двигайте её стрелками</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="icon">📍</div>
+            <h3>Адрес</h3>
+            <p>Санкт-Петербург, ул. Кофейная, 12<br>5 минут от метро «Кофеинская»</p>
+          </div>
+          <div class="contact-card">
+            <div class="icon">🕒</div>
+            <h3>Часы работы</h3>
+            <p>Пн–Пт: 8:00 – 22:00<br>Сб–Вс: 9:00 – 23:00</p>
+          </div>
+          <div class="contact-card">
+            <div class="icon">📞</div>
+            <h3>Телефон</h3>
+            <p>+7 (900) 123-45-67<br>@mokka_coffee в Telegram</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Бронирование стола</h2>
+          <p class="section-sub">Форма проверяет данные на лету — начните печатать и посмотрите на подсказки</p>
+        </div>
+
+        <form class="form-grid reveal" id="booking-form" novalidate>
+          <div class="field" id="f-name">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" placeholder="Как к вам обращаться?" autocomplete="name">
+            <small class="err-msg"></small>
+          </div>
+          <div class="field" id="f-phone">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+            <small class="err-msg"></small>
+          </div>
+          <div class="field" id="f-date">
+            <label for="date">Дата</label>
+            <input id="date" name="date" type="date">
+            <small class="err-msg"></small>
+          </div>
+          <div class="field" id="f-guests">
+            <label for="guests">Гостей</label>
+            <select id="guests" name="guests">
+              <option value="1">1 гость</option>
+              <option value="2" selected>2 гостя</option>
+              <option value="3">3 гостя</option>
+              <option value="4">4 гостя</option>
+              <option value="5">5+ гостей</option>
+            </select>
+            <small class="err-msg"></small>
+          </div>
+          <div class="field full" id="f-comment">
+            <label for="comment">Пожелания</label>
+            <textarea id="comment" name="comment" rows="3" placeholder="Столик у окна, розетка, детское кресло…"></textarea>
+            <small class="err-msg"></small>
+          </div>
+          <div class="full" style="text-align:center; margin-top:6px">
+            <button class="btn" type="submit" id="booking-submit">Забронировать</button>
+          </div>
+        </form>
+
+        <div class="playground" id="playground">
+          <div class="hint">Пока ждём подтверждение: тяните чашку мышью или двигайте стрелками ↑ ↓ ← →</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Частые вопросы</h2>
+          <p class="section-sub">Аккордеон: кликните по вопросу, чтобы раскрыть ответ</p>
+        </div>
+        <div class="faq-list reveal" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">
+          <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 36h64v22a18 18 0 0 1-18 18H26a18 18 0 0 1-18-18V36z" fill="#e0a458"/>
+            <ellipse cx="40" cy="35" rx="26" ry="4" fill="#f6ead8"/>
+          </svg>
+        </span>
+        МОККА
+      </a>
+      <nav class="footer-nav" aria-label="Навигация в футере">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <p class="footer-note">© <span id="year">2026</span>, кофейня МОККА — учебный промо-проект по курсу «JavaScript DOM»</p>
+    </div>
+  </footer>
+
+  <script src="js/art.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/contacts.js"></script>
+</body>
+</html>

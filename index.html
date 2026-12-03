@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>МОККА — кофейня | Свежая обжарка и спешелти-кофе</title>
+  <meta name="description" content="Кофейня МОККА: спешелти-зерно, обжарка на месте, десерты ручной работы. Многостраничный промо-сайт с интерактивом.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Cpath d='M8 36h64v22a18 18 0 0 1-18 18H26a18 18 0 0 1-18-18V36z' fill='%23e0a458'/%3E%3Cellipse cx='40' cy='35' rx='26' ry='4' fill='%23f6ead8'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="МОККА — на главную">
+        <span class="logo-mark">
+          <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 36h64v22a18 18 0 0 1-18 18H26a18 18 0 0 1-18-18V36z" fill="#e0a458"/>
+            <path d="M72 40h10a10 10 0 0 1 0 20H72v-7h10a3 3 0 0 0 0-6H72v-7z" fill="#c77b3f"/>
+            <ellipse cx="40" cy="35" rx="26" ry="4" fill="#f6ead8"/>
+          </svg>
+        </span>
+        МОККА
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="index.html">Главная</a>
+        <a class="nav-link" href="menu.html">Меню</a>
+        <a class="nav-link" href="gallery.html">Галерея</a>
+        <a class="nav-link" href="contacts.html">Контакты</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <div class="hero-slide current" data-slide="0">
+        <div class="hero-art" id="slide-art-0"></div>
+        <div class="hero-content">
+          <span class="hero-kicker">кофейня • спешелти • спб</span>
+          <h1 class="hero-title" id="hero-title">Свежая обжарка каждую неделю</h1>
+          <p class="hero-sub"><span id="typing"></span><span class="caret"></span></p>
+          <a class="btn" href="menu.html">Смотреть меню</a>
+        </div>
+      </div>
+      <div class="hero-slide" data-slide="1">
+        <div class="hero-art" id="slide-art-1"></div>
+        <div class="hero-content">
+          <span class="hero-kicker">зерно из эфиопии, кении и колумбии</span>
+          <h1 class="hero-title">Варим на V60, аэропрессе и фильтре</h1>
+          <p class="hero-sub"><span id="typing-1"></span><span class="caret"></span></p>
+          <a class="btn ghost" href="gallery.html">Заглянуть внутрь</a>
+        </div>
+      </div>
+      <div class="hero-slide" data-slide="2">
+        <div class="hero-art" id="slide-art-2"></div>
+        <div class="hero-content">
+          <span class="hero-kicker">третье место между домом и работой</span>
+          <h1 class="hero-title">Пространство, где хочется остаться</h1>
+          <p class="hero-sub"><span id="typing-2"></span><span class="caret"></span></p>
+          <a class="btn" href="contacts.html">Как нас найти</a>
+        </div>
+      </div>
+
+      <div class="hero-nav">
+        <div class="hero-arrows">
+          <button class="arrow-btn" type="button" id="prev-slide" aria-label="Предыдущий слайд">←</button>
+          <button class="arrow-btn" type="button" id="next-slide" aria-label="Следующий слайд">→</button>
+        </div>
+        <div class="hero-dots" id="hero-dots"></div>
+      </div>
+      <div class="scroll-hint">колесо мыши — вниз ↑</div>
+    </section>
+
+    <!-- ================= ФИЧИ ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Почему к нам возвращаются</h2>
+          <p class="section-sub">Наведите курсор на карточку — она живая, на JavaScript</p>
+        </div>
+        <div class="features-grid" id="features">
+          <article class="feature-card reveal" data-tilt>
+            <span class="feature-icon">🔥</span>
+            <h3>Обжарка на месте</h3>
+            <p>Ростер прямо в зале: каждое зерно прожаривается не позже чем за 14 дней до чашки.</p>
+          </article>
+          <article class="feature-card reveal" data-tilt>
+            <span class="feature-icon">☕</span>
+            <h3>Бариста-чемпионы</h3>
+            <p>Наша команда входит в топ-10 региона по каптестингу и латте-арту.</p>
+          </article>
+          <article class="feature-card reveal" data-tilt>
+            <span class="feature-icon">🍰</span>
+            <h3>Десерты ручной работы</h3>
+            <p>Чизкейки, круассаны и синнабоны — из собственной пекарни по соседству.</p>
+          </article>
+          <article class="feature-card reveal" data-tilt>
+            <span class="feature-icon">🔌</span>
+            <h3>Место для работы</h3>
+            <p>Розетки у каждого стола, гигабитный Wi-Fi и тишина до 18:00 в будни.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= СЧЁТЧИКИ ================= -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">МОККА в цифрах</h2>
+          <p class="section-sub">Числа оживают, когда попадают в поле зрения — прокрутите мышью</p>
+        </div>
+        <div class="stats-row">
+          <div class="stat reveal"><div class="stat-num" data-count="6" data-suffix=" лет">0</div><div class="stat-label">варим кофе</div></div>
+          <div class="stat reveal"><div class="stat-num" data-count="40" data-suffix="+">0</div><div class="stat-label">позиций в меню</div></div>
+          <div class="stat reveal"><div class="stat-num" data-count="12" data-suffix=" сортов">0</div><div class="stat-label">спешелти-зерна</div></div>
+          <div class="stat reveal"><div class="stat-num" data-count="9" data-suffix=" бариста">0</div><div class="stat-label">в команде</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= БЕГУЩАЯ СТРОКА ================= -->
+    <div class="marquee" id="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee-track"></div>
+    </div>
+
+    <!-- ================= CTA ================= -->
+    <section class="section">
+      <div class="container" style="text-align:center">
+        <div class="reveal">
+          <h2 class="section-title">Первая чашка — за наш счёт</h2>
+          <p class="section-sub">Забронируйте стол, и бариста предложит вам welcome-напиток.</p>
+          <p style="margin-top:30px"><a class="btn" href="contacts.html">Забронировать стол</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">
+          <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 36h64v22a18 18 0 0 1-18 18H26a18 18 0 0 1-18-18V36z" fill="#e0a458"/>
+            <ellipse cx="40" cy="35" rx="26" ry="4" fill="#f6ead8"/>
+          </svg>
+        </span>
+        МОККА
+      </a>
+      <nav class="footer-nav" aria-label="Навигация в футере">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <p class="footer-note">© <span id="year">2026</span>, кофейня МОККА — учебный промо-проект по курсу «JavaScript DOM»</p>
+    </div>
+  </footer>
+
+  <script src="js/art.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
